@@ -1,5 +1,5 @@
 ﻿// See https://aka.ms/new-console-template for more information
-using Tyuiu.GorbatenkoKR.Sprint1.Task0.V0.Lib;
+using Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Lib;
 DataService ds = new DataService();
 
 Console.Title = "Спринт #1 | Выполнила: Горбатенко К. Р. | ИСПБ-26-1";

@@ -1,5 +1,5 @@
-﻿using Tyuiu.GorbatenkoKR.Sprint1.Task0.V0.Lib;
-namespace Tyuiu.GorbatenkoKR.Sprint1.Task0.V0.Test
+﻿using Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Lib;
+namespace Tyuiu.GorbatenkoKR.Sprint1.Task0.V7.Test
 {
     [TestClass]
     public sealed class DataServiceTest
