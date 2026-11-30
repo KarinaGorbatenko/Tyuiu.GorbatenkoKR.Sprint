@@ -14,13 +14,13 @@ namespace Tyuiu.GorbatenkoKR.Sprint1
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #1                                                               *");
             Console.WriteLine("* Тема: Базовые навыки работы в C#                                        *");
-            Console.WriteLine("* Задание #1.1                                                              *");
-            Console.WriteLine("* Вариант #19                                                              *");
-            Console.WriteLine("* Выполнила: Горбатенко К. Р. | ИСПБ-26-1                            *");
+            Console.WriteLine("* Задание #1.1                                                            *");
+            Console.WriteLine("* Вариант #19                                                             *");
+            Console.WriteLine("* Выполнила: Горбатенко К. Р. | ИСПБ-26-1                                 *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, которая запрашивает у пользователя исходные данные, *");
-            Console.WriteLine("* вычисляет результат по формуле (x+10*y)/(x*y) и печатает его на экране.  *");
+            Console.WriteLine("* вычисляет результат по формуле (x+10*y)/(x*y) и печатает его на экране. *");
             Console.WriteLine("*                                                                         *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
